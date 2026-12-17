@@ -874,6 +874,8 @@ def enviar_factura_por_correo(factura, usuario, contexto=None):
         print(f"❌ Error al enviar factura #{factura.id}: {e}")
         return False
 
+
+
 # ============================================================
 # 👁️ Vista: vista rápida de producto
 # ============================================================
